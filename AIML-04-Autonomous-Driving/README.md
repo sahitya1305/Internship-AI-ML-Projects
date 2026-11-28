@@ -145,3 +145,18 @@ README (this) - `docs/ARCHITECTURE.md` + `docs/architecture.png` - `docs/MODULES
 - [ ] Run CARLA integration and TensorRT benchmark on compatible hardware.
 - [ ] Verify W&B online logging.
 - [ ] Review `docs/LOCAL_VALIDATION.md`, finish the presentation and reflection, and commit the project.
+
+---
+
+## Demo Videos
+
+The following videos demonstrate the perception pipeline and simulation outputs.
+
+1. [Synthetic driving perception – detection, tracking and lane overlays](outputs/videos/synthetic_drive_perception_mosaic.mp4)
+2. [Closed-loop braking – stopped vehicle scenario (synthetic simulation)](outputs/videos/closed_loop_stopped.mp4)
+3. [Closed-loop braking – pedestrian scenario (synthetic simulation)](outputs/videos/closed_loop_pedestrian.mp4)
+4. [ROS 2 perception pipeline demo](outputs/videos/ros2_demo_short.mp4)
+
+## Project Presentation
+
+[View AIML-04 Autonomous Driving Presentation](docs/presentations/AIML-04_Autonomous_Driving_Presentation.pptx)
