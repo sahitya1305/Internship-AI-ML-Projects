@@ -100,7 +100,24 @@ Internship-AI-ML-Projects/
 ```
 
 ---
+---
 
+## Project Documentation & Demos
+
+### AIML-01 — Financial Fraud Detection
+- [Project README](AIML-01-Financial-Fraud-Detection/README.md)
+- [Presentation](AIML-01-Financial-Fraud-Detection/docs/presentations/AIML-01_Financial_Fraud_Detection_Presentation.pptx)
+- [Demo Video](https://drive.google.com/file/d/1eZtQFC626rCZQbnnKWXY1AY1gjfLMh50/view?usp=sharing)
+
+### AIML-04 — Autonomous Driving
+- [Project README](AIML-04-Autonomous-Driving/README.md)
+- [Presentation](AIML-04-Autonomous-Driving/docs/presentations/AIML-04_Autonomous_Driving_Presentation.pptx)
+- [Perception Pipeline Demo](AIML-04-Autonomous-Driving/outputs/videos/synthetic_drive_perception_mosaic.mp4)
+- [Stopped-Vehicle Simulation](AIML-04-Autonomous-Driving/outputs/videos/closed_loop_stopped.mp4)
+- [Pedestrian Simulation](AIML-04-Autonomous-Driving/outputs/videos/closed_loop_pedestrian.mp4)
+- [ROS 2 Demo](AIML-04-Autonomous-Driving/outputs/videos/ros2_demo_short.mp4)
+
+----
 ## Notes
 
 - Results are based on the datasets and testing environments documented in each project.
