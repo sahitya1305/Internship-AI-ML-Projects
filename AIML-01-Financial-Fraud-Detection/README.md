@@ -114,3 +114,13 @@ Synthetic data only; the 0.94 PR-AUC is **optimistic** because the generator's f
 
 ## Future enhancements
 Real datasets (PaySim / IEEE-CIS) behind the same column mapping; trained GraphSAGE; real Feast and Kafka validation; calibrated probabilities; PostgreSQL; drift-triggered retraining approval workflow; role-based access.
+
+## Demo Video
+
+Watch the AIML-01 Financial Fraud Detection Platform demonstration:
+
+[**View FRAUDWATCH AI Demo Video**](https://drive.google.com/file/d/1eZtQFC626rCZQbnnKWXY1AY1gjfLMh50/view?usp=sharing)
+
+The video demonstrates the dashboard, simulated transaction monitoring, fraud alerts, investigation features, fraud network visualization, and model performance.
+
+
