@@ -1,0 +1,81 @@
+# NOT TESTED (no cluster available during the build). Minikube: `minikube image load fraudwatch:latest`
+# after `docker build -t fraudwatch:latest .`, then `kubectl apply -f kubernetes/`.
+apiVersion: v1
+kind: Namespace
+metadata: {name: fraudwatch}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: fraudwatch-config, namespace: fraudwatch}
+data:
+  FRAUDWATCH_DB_PATH: /app/data/fraudwatch.db
+  FRAUDWATCH_API_URL: http://backend:8000
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: fraudwatch-secret, namespace: fraudwatch}
+type: Opaque
+stringData:
+  FRAUDWATCH_API_KEY: ""   # TEMPLATE: set a value before applying; never commit real secrets
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: {name: fraudwatch-data, namespace: fraudwatch}
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: {requests: {storage: 1Gi}}
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: backend, namespace: fraudwatch}
+spec:
+  replicas: 1   # SQLite + in-memory state => single replica only
+  selector: {matchLabels: {app: backend}}
+  template:
+    metadata: {labels: {app: backend}}
+    spec:
+      containers:
+        - name: backend
+          image: fraudwatch:latest
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "uvicorn", "backend.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+          ports: [{containerPort: 8000}]
+          envFrom: [{configMapRef: {name: fraudwatch-config}}, {secretRef: {name: fraudwatch-secret}}]
+          volumeMounts: [{name: data, mountPath: /app/data}]
+          readinessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 10, periodSeconds: 10}
+          livenessProbe: {httpGet: {path: /health, port: 8000}, initialDelaySeconds: 30, periodSeconds: 20}
+          resources: {requests: {cpu: 250m, memory: 512Mi}, limits: {memory: 2Gi}}
+      volumes: [{name: data, persistentVolumeClaim: {claimName: fraudwatch-data}}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: dashboard, namespace: fraudwatch}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: dashboard}}
+  template:
+    metadata: {labels: {app: dashboard}}
+    spec:
+      containers:
+        - name: dashboard
+          image: fraudwatch:latest
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-m", "streamlit", "run", "app/dashboard/main.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+          ports: [{containerPort: 8501}]
+          envFrom: [{configMapRef: {name: fraudwatch-config}}, {secretRef: {name: fraudwatch-secret}}]
+          resources: {requests: {cpu: 100m, memory: 256Mi}, limits: {memory: 1Gi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: backend, namespace: fraudwatch}
+spec:
+  selector: {app: backend}
+  ports: [{port: 8000, targetPort: 8000}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: dashboard, namespace: fraudwatch}
+spec:
+  type: NodePort
+  selector: {app: dashboard}
+  ports: [{port: 8501, targetPort: 8501}]

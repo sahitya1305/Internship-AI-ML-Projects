@@ -1,0 +1,91 @@
+{
+  "total_transactions": 121916,
+  "fraud_cases": 1564,
+  "legitimate_transactions": 120352,
+  "fraud_percentage": 1.2829,
+  "missing_values": {},
+  "empty_string_cells": {},
+  "duplicate_rows": 0,
+  "duplicate_transaction_ids": 0,
+  "amount_stats": {
+    "count": 121916.0,
+    "mean": 284.43,
+    "std": 823.77,
+    "min": 1.0,
+    "25%": 37.89,
+    "50%": 90.27,
+    "75%": 243.06,
+    "max": 35850.56
+  },
+  "unique_customers": 1570,
+  "unique_devices": 2218,
+  "date_range": [
+    "2025-01-01 00:03:07",
+    "2025-03-01 23:58:51"
+  ],
+  "amount_stats_by_class": {
+    "legitimate": {
+      "count": 120352.0,
+      "mean": 249.92,
+      "std": 601.77,
+      "min": 1.0,
+      "25%": 37.49,
+      "50%": 88.55,
+      "75%": 236.28,
+      "max": 20000.0
+    },
+    "fraud": {
+      "count": 1564.0,
+      "mean": 2940.2,
+      "std": 4230.6,
+      "min": 1.0,
+      "25%": 213.06,
+      "50%": 882.42,
+      "75%": 3819.17,
+      "max": 35850.56
+    }
+  },
+  "fraud_by_type": {
+    "CASH_IN": {
+      "transactions": 10744,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0
+    },
+    "CASH_OUT": {
+      "transactions": 18679,
+      "fraud": 347,
+      "fraud_rate_pct": 1.858
+    },
+    "DEBIT": {
+      "transactions": 11503,
+      "fraud": 0,
+      "fraud_rate_pct": 0.0
+    },
+    "PAYMENT": {
+      "transactions": 57619,
+      "fraud": 412,
+      "fraud_rate_pct": 0.715
+    },
+    "TRANSFER": {
+      "transactions": 23371,
+      "fraud": 805,
+      "fraud_rate_pct": 3.444
+    }
+  },
+  "fraud_by_scenario": {
+    "RAPID_SUCCESSIVE": 369,
+    "MULE_TRANSFER": 247,
+    "STRUCTURING": 202,
+    "ACCOUNT_TAKEOVER": 195,
+    "FRAUD_RING": 192,
+    "NEW_DEVICE": 106,
+    "LARGE_UNUSUAL": 99,
+    "LOCATION_CHANGE": 78,
+    "NIGHT_TRANSACTION": 76
+  },
+  "customer_behaviour": {
+    "avg_txns_per_customer": 77.65,
+    "median_txns_per_customer": 62.0,
+    "max_txns_per_customer": 910
+  }
+}

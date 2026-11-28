@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+mlruns/
+models/archive/
+*.log
+.DS_Store
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Experiment tracking and generated caches
+wandb/
+.cache/
+
+models/backup_before_retraining/

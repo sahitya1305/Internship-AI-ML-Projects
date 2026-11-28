@@ -1,0 +1,874 @@
+{
+  "dataset": "SYNTHETIC (locally generated, not real banking data)",
+  "tag": "initial",
+  "version": "20261127-061313",
+  "primary_model": "XGBoost",
+  "models": {
+    "Logistic Regression": {
+      "threshold_from_validation": 0.9713666113981493,
+      "validation": {
+        "threshold": 0.9713666113981493,
+        "precision": 0.8101851851851852,
+        "recall": 0.6809338521400778,
+        "f1": 0.7399577167019028,
+        "roc_auc": 0.9941988169307099,
+        "pr_auc": 0.8389462099181166,
+        "false_positive_rate": 0.002273987798114254,
+        "fraud_detection_rate": 0.6809338521400778,
+        "confusion_matrix": {
+          "tn": 17989,
+          "fp": 41,
+          "fn": 82,
+          "tp": 175
+        },
+        "n": 18287,
+        "n_fraud": 257
+      },
+      "test": {
+        "threshold": 0.9713666113981493,
+        "precision": 0.6927374301675978,
+        "recall": 0.6108374384236454,
+        "f1": 0.6492146596858639,
+        "roc_auc": 0.9858277346574945,
+        "pr_auc": 0.7467982232234129,
+        "false_positive_rate": 0.0030411943599668234,
+        "fraud_detection_rate": 0.6108374384236454,
+        "confusion_matrix": {
+          "tn": 18030,
+          "fp": 55,
+          "fn": 79,
+          "tp": 124
+        },
+        "n": 18288,
+        "n_fraud": 203
+      },
+      "train_seconds": 0.52,
+      "threshold_table_test": [
+        {
+          "threshold": 0.05,
+          "precision": 0.07578065498857578,
+          "recall": 0.9802955665024631,
+          "f1": 0.14068575468363378,
+          "false_positive_rate": 0.13419961293889965,
+          "flagged": 2626
+        },
+        {
+          "threshold": 0.1,
+          "precision": 0.12031438935912939,
+          "recall": 0.9802955665024631,
+          "f1": 0.2143241787829833,
+          "false_positive_rate": 0.0804534144318496,
+          "flagged": 1654
+        },
+        {
+          "threshold": 0.15,
+          "precision": 0.15342679127725856,
+          "recall": 0.9704433497536946,
+          "f1": 0.2649630127774042,
+          "false_positive_rate": 0.060105059441526124,
+          "flagged": 1284
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.18031278748850046,
+          "recall": 0.9655172413793104,
+          "f1": 0.30387596899224806,
+          "false_positive_rate": 0.04926734863146254,
+          "flagged": 1087
+        },
+        {
+          "threshold": 0.25,
+          "precision": 0.20380147835269272,
+          "recall": 0.9507389162561576,
+          "f1": 0.3356521739130435,
+          "false_positive_rate": 0.04169200995299972,
+          "flagged": 947
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.23058542413381122,
+          "recall": 0.9507389162561576,
+          "f1": 0.37115384615384617,
+          "false_positive_rate": 0.035609621233066074,
+          "flagged": 837
+        },
+        {
+          "threshold": 0.35,
+          "precision": 0.2532808398950131,
+          "recall": 0.9507389162561576,
+          "f1": 0.4,
+          "false_positive_rate": 0.0314625380149295,
+          "flagged": 762
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.2778581765557164,
+          "recall": 0.9458128078817734,
+          "f1": 0.42953020134228187,
+          "false_positive_rate": 0.027591927011335362,
+          "flagged": 691
+        },
+        {
+          "threshold": 0.45,
+          "precision": 0.3052464228934817,
+          "recall": 0.9458128078817734,
+          "f1": 0.46153846153846156,
+          "false_positive_rate": 0.024163671551009125,
+          "flagged": 629
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.32752613240418116,
+          "recall": 0.9261083743842364,
+          "f1": 0.4839124839124839,
+          "false_positive_rate": 0.02134365496267625,
+          "flagged": 574
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.34579439252336447,
+          "recall": 0.9113300492610837,
+          "f1": 0.5013550135501355,
+          "false_positive_rate": 0.019353055017970695,
+          "flagged": 535
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.3616600790513834,
+          "recall": 0.9014778325123153,
+          "f1": 0.5162200282087447,
+          "false_positive_rate": 0.017860105059441526,
+          "flagged": 506
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.39439655172413796,
+          "recall": 0.9014778325123153,
+          "f1": 0.5487256371814093,
+          "false_positive_rate": 0.015537738457285042,
+          "flagged": 464
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.42424242424242425,
+          "recall": 0.896551724137931,
+          "f1": 0.5759493670886076,
+          "false_positive_rate": 0.013657727398396461,
+          "flagged": 429
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.45202020202020204,
+          "recall": 0.8817733990147784,
+          "f1": 0.5976627712854758,
+          "false_positive_rate": 0.01199889411114183,
+          "flagged": 396
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.48753462603878117,
+          "recall": 0.8669950738916257,
+          "f1": 0.624113475177305,
+          "false_positive_rate": 0.010229471938070224,
+          "flagged": 361
+        },
+        {
+          "threshold": 0.85,
+          "precision": 0.5108359133126935,
+          "recall": 0.812807881773399,
+          "f1": 0.6273764258555133,
+          "false_positive_rate": 0.008736521979541056,
+          "flagged": 323
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.5655430711610487,
+          "recall": 0.7438423645320197,
+          "f1": 0.6425531914893617,
+          "false_positive_rate": 0.006414155377384573,
+          "flagged": 267
+        },
+        {
+          "threshold": 0.95,
+          "precision": 0.6634615384615384,
+          "recall": 0.6798029556650246,
+          "f1": 0.6715328467153284,
+          "false_positive_rate": 0.003870611003594139,
+          "flagged": 208
+        }
+      ]
+    },
+    "Random Forest": {
+      "threshold_from_validation": 0.39382477153224615,
+      "validation": {
+        "threshold": 0.39382477153224615,
+        "precision": 0.8045977011494253,
+        "recall": 0.8171206225680934,
+        "f1": 0.8108108108108109,
+        "roc_auc": 0.9961941942849251,
+        "pr_auc": 0.8855106360794915,
+        "false_positive_rate": 0.0028286189683860235,
+        "fraud_detection_rate": 0.8171206225680934,
+        "confusion_matrix": {
+          "tn": 17979,
+          "fp": 51,
+          "fn": 47,
+          "tp": 210
+        },
+        "n": 18287,
+        "n_fraud": 257
+      },
+      "test": {
+        "threshold": 0.39382477153224615,
+        "precision": 0.8272251308900523,
+        "recall": 0.7783251231527094,
+        "f1": 0.8020304568527918,
+        "roc_auc": 0.9962925484609486,
+        "pr_auc": 0.8943695414385845,
+        "false_positive_rate": 0.001824716615980094,
+        "fraud_detection_rate": 0.7783251231527094,
+        "confusion_matrix": {
+          "tn": 18052,
+          "fp": 33,
+          "fn": 45,
+          "tp": 158
+        },
+        "n": 18288,
+        "n_fraud": 203
+      },
+      "train_seconds": 2.66,
+      "threshold_table_test": [
+        {
+          "threshold": 0.05,
+          "precision": 0.2653333333333333,
+          "recall": 0.9802955665024631,
+          "f1": 0.4176285414480588,
+          "false_positive_rate": 0.03046723804257672,
+          "flagged": 750
+        },
+        {
+          "threshold": 0.1,
+          "precision": 0.44469525959367945,
+          "recall": 0.9704433497536946,
+          "f1": 0.6099071207430341,
+          "false_positive_rate": 0.013602432955487973,
+          "flagged": 443
+        },
+        {
+          "threshold": 0.15,
+          "precision": 0.5495750708215298,
+          "recall": 0.9556650246305419,
+          "f1": 0.697841726618705,
+          "false_positive_rate": 0.008791816422449543,
+          "flagged": 353
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.625,
+          "recall": 0.9359605911330049,
+          "f1": 0.7495069033530573,
+          "false_positive_rate": 0.006303566491567597,
+          "flagged": 304
+        },
+        {
+          "threshold": 0.25,
+          "precision": 0.6814814814814815,
+          "recall": 0.9064039408866995,
+          "f1": 0.7780126849894292,
+          "false_positive_rate": 0.004755322090129942,
+          "flagged": 270
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.75,
+          "recall": 0.8719211822660099,
+          "f1": 0.806378132118451,
+          "false_positive_rate": 0.003262372131600774,
+          "flagged": 236
+        },
+        {
+          "threshold": 0.35,
+          "precision": 0.7932692307692307,
+          "recall": 0.812807881773399,
+          "f1": 0.8029197080291971,
+          "false_positive_rate": 0.002377661045064971,
+          "flagged": 208
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.8297872340425532,
+          "recall": 0.7684729064039408,
+          "f1": 0.7979539641943734,
+          "false_positive_rate": 0.0017694221730716064,
+          "flagged": 188
+        },
+        {
+          "threshold": 0.45,
+          "precision": 0.8713450292397661,
+          "recall": 0.7339901477832512,
+          "f1": 0.7967914438502673,
+          "false_positive_rate": 0.0012164777439867293,
+          "flagged": 171
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.8860759493670886,
+          "recall": 0.6896551724137931,
+          "f1": 0.775623268698061,
+          "false_positive_rate": 0.0009952999723527786,
+          "flagged": 158
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.9054054054054054,
+          "recall": 0.6600985221674877,
+          "f1": 0.7635327635327636,
+          "false_positive_rate": 0.0007741222007188278,
+          "flagged": 148
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.9473684210526315,
+          "recall": 0.6206896551724138,
+          "f1": 0.75,
+          "false_positive_rate": 0.0003870611003594139,
+          "flagged": 133
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.9444444444444444,
+          "recall": 0.5862068965517241,
+          "f1": 0.723404255319149,
+          "false_positive_rate": 0.0003870611003594139,
+          "flagged": 126
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.9658119658119658,
+          "recall": 0.5566502463054187,
+          "f1": 0.70625,
+          "false_positive_rate": 0.0002211777716339508,
+          "flagged": 117
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.9716981132075472,
+          "recall": 0.5073891625615764,
+          "f1": 0.6666666666666666,
+          "false_positive_rate": 0.00016588332872546308,
+          "flagged": 106
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.9888888888888889,
+          "recall": 0.43842364532019706,
+          "f1": 0.6075085324232082,
+          "false_positive_rate": 5.52944429084877e-05,
+          "flagged": 90
+        },
+        {
+          "threshold": 0.85,
+          "precision": 0.9873417721518988,
+          "recall": 0.3842364532019704,
+          "f1": 0.5531914893617021,
+          "false_positive_rate": 5.52944429084877e-05,
+          "flagged": 79
+        },
+        {
+          "threshold": 0.9,
+          "precision": 1.0,
+          "recall": 0.24630541871921183,
+          "f1": 0.3952569169960474,
+          "false_positive_rate": 0.0,
+          "flagged": 50
+        },
+        {
+          "threshold": 0.95,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "f1": 0.25,
+          "false_positive_rate": 0.0,
+          "flagged": 29
+        }
+      ]
+    },
+    "XGBoost": {
+      "threshold_from_validation": 0.4275038360895004,
+      "validation": {
+        "threshold": 0.4275038360895004,
+        "precision": 0.8888888888888888,
+        "recall": 0.9027237354085603,
+        "f1": 0.8957528957528957,
+        "roc_auc": 0.9985167392866623,
+        "pr_auc": 0.9510498516485943,
+        "false_positive_rate": 0.001608430393788131,
+        "fraud_detection_rate": 0.9027237354085603,
+        "confusion_matrix": {
+          "tn": 18001,
+          "fp": 29,
+          "fn": 25,
+          "tp": 232
+        },
+        "n": 18287,
+        "n_fraud": 257
+      },
+      "test": {
+        "threshold": 0.4275038360895004,
+        "precision": 0.8865979381443299,
+        "recall": 0.8472906403940886,
+        "f1": 0.8664987405541562,
+        "roc_auc": 0.9989545809266859,
+        "pr_auc": 0.9417819569025729,
+        "false_positive_rate": 0.0012164777439867293,
+        "fraud_detection_rate": 0.8472906403940886,
+        "confusion_matrix": {
+          "tn": 18063,
+          "fp": 22,
+          "fn": 31,
+          "tp": 172
+        },
+        "n": 18288,
+        "n_fraud": 203
+      },
+      "train_seconds": 5.06,
+      "threshold_table_test": [
+        {
+          "threshold": 0.05,
+          "precision": 0.5816023738872403,
+          "recall": 0.9655172413793104,
+          "f1": 0.725925925925926,
+          "false_positive_rate": 0.007796516450096765,
+          "flagged": 337
+        },
+        {
+          "threshold": 0.1,
+          "precision": 0.6857142857142857,
+          "recall": 0.9458128078817734,
+          "f1": 0.7950310559006211,
+          "false_positive_rate": 0.004865910975946917,
+          "flagged": 280
+        },
+        {
+          "threshold": 0.15,
+          "precision": 0.7401574803149606,
+          "recall": 0.9261083743842364,
+          "f1": 0.8227571115973742,
+          "false_positive_rate": 0.003649433231960188,
+          "flagged": 254
+        },
+        {
+          "threshold": 0.2,
+          "precision": 0.7782426778242678,
+          "recall": 0.916256157635468,
+          "f1": 0.8416289592760181,
+          "false_positive_rate": 0.002930605474149848,
+          "flagged": 239
+        },
+        {
+          "threshold": 0.25,
+          "precision": 0.8333333333333334,
+          "recall": 0.9113300492610837,
+          "f1": 0.8705882352941177,
+          "false_positive_rate": 0.002045894387614045,
+          "flagged": 222
+        },
+        {
+          "threshold": 0.3,
+          "precision": 0.8450704225352113,
+          "recall": 0.8866995073891626,
+          "f1": 0.8653846153846154,
+          "false_positive_rate": 0.001824716615980094,
+          "flagged": 213
+        },
+        {
+          "threshold": 0.35,
+          "precision": 0.8585365853658536,
+          "recall": 0.8669950738916257,
+          "f1": 0.8627450980392157,
+          "false_positive_rate": 0.0016035388443461432,
+          "flagged": 205
+        },
+        {
+          "threshold": 0.4,
+          "precision": 0.8838383838383839,
+          "recall": 0.8620689655172413,
+          "f1": 0.8728179551122195,
+          "false_positive_rate": 0.001271772186895217,
+          "flagged": 198
+        },
+        {
+          "threshold": 0.45,
+          "precision": 0.8860103626943006,
+          "recall": 0.8423645320197044,
+          "f1": 0.8636363636363636,
+          "false_positive_rate": 0.0012164777439867293,
+          "flagged": 193
+        },
+        {
+          "threshold": 0.5,
+          "precision": 0.9042553191489362,
+          "recall": 0.8374384236453202,
+          "f1": 0.8695652173913043,
+          "false_positive_rate": 0.0009952999723527786,
+          "flagged": 188
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.9175824175824175,
+          "recall": 0.8226600985221675,
+          "f1": 0.8675324675324675,
+          "false_positive_rate": 0.0008294166436273154,
+          "flagged": 182
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.9162011173184358,
+          "recall": 0.8078817733990148,
+          "f1": 0.8586387434554974,
+          "false_positive_rate": 0.0008294166436273154,
+          "flagged": 179
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.9252873563218391,
+          "recall": 0.7931034482758621,
+          "f1": 0.8541114058355438,
+          "false_positive_rate": 0.0007188277578103401,
+          "flagged": 174
+        },
+        {
+          "threshold": 0.7,
+          "precision": 0.9221556886227545,
+          "recall": 0.7586206896551724,
+          "f1": 0.8324324324324325,
+          "false_positive_rate": 0.0007188277578103401,
+          "flagged": 167
+        },
+        {
+          "threshold": 0.75,
+          "precision": 0.9447852760736196,
+          "recall": 0.7586206896551724,
+          "f1": 0.8415300546448088,
+          "false_positive_rate": 0.0004976499861763893,
+          "flagged": 163
+        },
+        {
+          "threshold": 0.8,
+          "precision": 0.9615384615384616,
+          "recall": 0.7389162561576355,
+          "f1": 0.8356545961002786,
+          "false_positive_rate": 0.00033176665745092616,
+          "flagged": 156
+        },
+        {
+          "threshold": 0.85,
+          "precision": 0.9666666666666667,
+          "recall": 0.7142857142857143,
+          "f1": 0.8215297450424929,
+          "false_positive_rate": 0.0002764722145424385,
+          "flagged": 150
+        },
+        {
+          "threshold": 0.9,
+          "precision": 0.9777777777777777,
+          "recall": 0.6502463054187192,
+          "f1": 0.7810650887573964,
+          "false_positive_rate": 0.00016588332872546308,
+          "flagged": 135
+        },
+        {
+          "threshold": 0.95,
+          "precision": 0.9830508474576272,
+          "recall": 0.5714285714285714,
+          "f1": 0.7227414330218068,
+          "false_positive_rate": 0.0001105888858169754,
+          "flagged": 118
+        }
+      ]
+    }
+  },
+  "hybrid": {
+    "weights": {
+      "ml": 0.8,
+      "graph": 0.05,
+      "rules": 0.15
+    },
+    "thresholds": {
+      "medium": 26.74,
+      "high": 38.21,
+      "critical": 76.41
+    },
+    "test": {
+      "threshold": 38.21,
+      "precision": 0.8883248730964467,
+      "recall": 0.8620689655172413,
+      "f1": 0.875,
+      "roc_auc": 0.996238071177295,
+      "pr_auc": 0.9137533015247198,
+      "false_positive_rate": 0.0012164777439867293,
+      "fraud_detection_rate": 0.8620689655172413,
+      "confusion_matrix": {
+        "tn": 18063,
+        "fp": 22,
+        "fn": 28,
+        "tp": 175
+      },
+      "n": 18288,
+      "n_fraud": 203
+    },
+    "validation": {
+      "threshold": 38.21,
+      "precision": 0.8850574712643678,
+      "recall": 0.8988326848249028,
+      "f1": 0.8918918918918919,
+      "roc_auc": 0.9953581471434336,
+      "pr_auc": 0.938232469817608,
+      "false_positive_rate": 0.0016638935108153079,
+      "fraud_detection_rate": 0.8988326848249028,
+      "confusion_matrix": {
+        "tn": 18000,
+        "fp": 30,
+        "fn": 26,
+        "tp": 231
+      },
+      "n": 18287,
+      "n_fraud": 257
+    },
+    "rules_only_test": {
+      "threshold": 25.0,
+      "precision": 0.09581646423751687,
+      "recall": 0.6995073891625616,
+      "f1": 0.1685459940652819,
+      "roc_auc": 0.9054898120669908,
+      "pr_auc": 0.3686318132374862,
+      "false_positive_rate": 0.07409455349737351,
+      "fraud_detection_rate": 0.6995073891625616,
+      "confusion_matrix": {
+        "tn": 16745,
+        "fp": 1340,
+        "fn": 61,
+        "tp": 142
+      },
+      "n": 18288,
+      "n_fraud": 203
+    },
+    "graph_only_test": {
+      "threshold": 25.0,
+      "precision": 0.06921487603305786,
+      "recall": 0.33004926108374383,
+      "f1": 0.11443210930828351,
+      "roc_auc": 0.6926431152289884,
+      "pr_auc": 0.05169881724221913,
+      "false_positive_rate": 0.049820293060547416,
+      "fraud_detection_rate": 0.33004926108374383,
+      "confusion_matrix": {
+        "tn": 17184,
+        "fp": 901,
+        "fn": 136,
+        "tp": 67
+      },
+      "n": 18288,
+      "n_fraud": 203
+    },
+    "threshold_table_test": [
+      {
+        "threshold": 5.0,
+        "precision": 0.15320121951219512,
+        "recall": 0.9901477832512315,
+        "f1": 0.26534653465346536,
+        "false_positive_rate": 0.061432126071329834,
+        "flagged": 1312
+      },
+      {
+        "threshold": 10.0,
+        "precision": 0.3683206106870229,
+        "recall": 0.9507389162561576,
+        "f1": 0.530949105914718,
+        "false_positive_rate": 0.018302460602709427,
+        "flagged": 524
+      },
+      {
+        "threshold": 15.0,
+        "precision": 0.706766917293233,
+        "recall": 0.9261083743842364,
+        "f1": 0.8017057569296375,
+        "false_positive_rate": 0.004312966546862041,
+        "flagged": 266
+      },
+      {
+        "threshold": 20.0,
+        "precision": 0.7805907172995781,
+        "recall": 0.9113300492610837,
+        "f1": 0.8409090909090909,
+        "false_positive_rate": 0.0028753110312413604,
+        "flagged": 237
+      },
+      {
+        "threshold": 25.0,
+        "precision": 0.8061674008810573,
+        "recall": 0.9014778325123153,
+        "f1": 0.8511627906976744,
+        "false_positive_rate": 0.0024329554879734586,
+        "flagged": 227
+      },
+      {
+        "threshold": 30.0,
+        "precision": 0.8403755868544601,
+        "recall": 0.8817733990147784,
+        "f1": 0.8605769230769231,
+        "false_positive_rate": 0.0018800110588885817,
+        "flagged": 213
+      },
+      {
+        "threshold": 35.0,
+        "precision": 0.8762376237623762,
+        "recall": 0.8719211822660099,
+        "f1": 0.8740740740740741,
+        "false_positive_rate": 0.0013823610727121925,
+        "flagged": 202
+      },
+      {
+        "threshold": 40.0,
+        "precision": 0.8917525773195877,
+        "recall": 0.8522167487684729,
+        "f1": 0.871536523929471,
+        "false_positive_rate": 0.0011611833010782416,
+        "flagged": 194
+      },
+      {
+        "threshold": 45.0,
+        "precision": 0.9090909090909091,
+        "recall": 0.8374384236453202,
+        "f1": 0.8717948717948718,
+        "false_positive_rate": 0.0009400055294442909,
+        "flagged": 187
+      },
+      {
+        "threshold": 50.0,
+        "precision": 0.9175824175824175,
+        "recall": 0.8226600985221675,
+        "f1": 0.8675324675324675,
+        "false_positive_rate": 0.0008294166436273154,
+        "flagged": 182
+      },
+      {
+        "threshold": 55.0,
+        "precision": 0.9166666666666666,
+        "recall": 0.812807881773399,
+        "f1": 0.8616187989556136,
+        "false_positive_rate": 0.0008294166436273154,
+        "flagged": 180
+      },
+      {
+        "threshold": 60.0,
+        "precision": 0.9230769230769231,
+        "recall": 0.7684729064039408,
+        "f1": 0.8387096774193549,
+        "false_positive_rate": 0.0007188277578103401,
+        "flagged": 169
+      },
+      {
+        "threshold": 65.0,
+        "precision": 0.9506172839506173,
+        "recall": 0.7586206896551724,
+        "f1": 0.8438356164383561,
+        "false_positive_rate": 0.0004423555432679016,
+        "flagged": 162
+      },
+      {
+        "threshold": 70.0,
+        "precision": 0.9671052631578947,
+        "recall": 0.7241379310344828,
+        "f1": 0.828169014084507,
+        "false_positive_rate": 0.0002764722145424385,
+        "flagged": 152
+      },
+      {
+        "threshold": 75.0,
+        "precision": 0.9726027397260274,
+        "recall": 0.6995073891625616,
+        "f1": 0.8137535816618912,
+        "false_positive_rate": 0.0002211777716339508,
+        "flagged": 146
+      },
+      {
+        "threshold": 80.0,
+        "precision": 0.9672131147540983,
+        "recall": 0.5812807881773399,
+        "f1": 0.7261538461538461,
+        "false_positive_rate": 0.0002211777716339508,
+        "flagged": 122
+      },
+      {
+        "threshold": 85.0,
+        "precision": 0.9620253164556962,
+        "recall": 0.37438423645320196,
+        "f1": 0.5390070921985816,
+        "false_positive_rate": 0.00016588332872546308,
+        "flagged": 79
+      },
+      {
+        "threshold": 90.0,
+        "precision": 0.9672131147540983,
+        "recall": 0.29064039408866993,
+        "f1": 0.44696969696969696,
+        "false_positive_rate": 0.0001105888858169754,
+        "flagged": 61
+      },
+      {
+        "threshold": 95.0,
+        "precision": 1.0,
+        "recall": 0.12315270935960591,
+        "f1": 0.21929824561403508,
+        "false_positive_rate": 0.0,
+        "flagged": 25
+      }
+    ]
+  },
+  "feature_importance": {
+    "new_device": 0.11630144594901831,
+    "amount": 0.10462563372226834,
+    "txn_1m": 0.08203990382521945,
+    "secs_since_prev": 0.06663216631538386,
+    "log_amount": 0.06554040902051744,
+    "device_change": 0.05827028283697837,
+    "device_shared_accounts": 0.05452561403661401,
+    "is_new_dest": 0.050016205847551905,
+    "dest_repeat_count": 0.0462428091253221,
+    "balance_ratio": 0.04189264906225419,
+    "type_code": 0.04131821439291883,
+    "new_location": 0.037679369501956855,
+    "txn_5m": 0.025840057490120583,
+    "amount_sum_1h": 0.025738961975708494,
+    "location_change": 0.02570661727861537,
+    "channel_code": 0.025416085712655412,
+    "dest_distinct_senders": 0.02186055729590206,
+    "near_limit_1h": 0.012930738112773416,
+    "is_night": 0.01252447546952664,
+    "amount_deviation": 0.012398691682386477,
+    "merchant_txn_count": 0.00817529982024852,
+    "amount_ratio_to_avg": 0.007681803675629564,
+    "txn_1h": 0.007654603371437909,
+    "hour": 0.00754754063630006,
+    "dest_in_count": 0.0075119011899104976,
+    "cust_txn_count": 0.0067186040603109684,
+    "cust_avg_amount": 0.005930199203666745,
+    "amount_zscore": 0.005633182998091511,
+    "cust_std_amount": 0.005031034616674126,
+    "day_of_week": 0.004472867986864889,
+    "is_weekend": 0.004226685751934581,
+    "balance_drained": 0.001915388035238518
+  },
+  "performance": {
+    "feature_replay_seconds": 10.14,
+    "train_seconds": {
+      "Logistic Regression": 0.52,
+      "Random Forest": 2.66,
+      "XGBoost": 5.06
+    },
+    "single_row_model_inference_ms": 5.713,
+    "batch_inference_rows_per_second": 712799.0,
+    "total_pipeline_seconds": 22.7
+  },
+  "experiment_tracking": "mlflow"
+}

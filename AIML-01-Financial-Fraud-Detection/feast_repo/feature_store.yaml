@@ -1,0 +1,7 @@
+# NOT VERIFIED: Feast was never installed or run during the build. The runtime uses the local
+# SQLite/Pandas feature store (src/feature_store/store.py). These files document the equivalent Feast layout.
+project: fraudwatch
+registry: data/feast_registry.db
+provider: local
+online_store: {type: sqlite, path: data/feast_online.db}
+offline_store: {type: file}

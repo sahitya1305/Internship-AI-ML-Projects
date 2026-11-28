@@ -1,0 +1,24 @@
+{
+  "machine": "Linux x86_64 Python 3.12.3",
+  "note": "Measured in the build sandbox (1 vCPU, 3 GB RAM). Re-run on your laptop for your own numbers.",
+  "service_startup_seconds": 0.12,
+  "training_seconds": {
+    "Logistic Regression": 0.2,
+    "Random Forest": 12.68,
+    "XGBoost": 3.91
+  },
+  "feature_replay_seconds_for_122k_rows": 6.16,
+  "single_transaction_pipeline_ms": {
+    "median_scoring_only": 1.28,
+    "p95_scoring_only": 1.51,
+    "median_with_db_persist": 3.25,
+    "p95_with_db_persist": 3.61
+  },
+  "model_only_single_row_ms": 2.136,
+  "model_only_batch_rows_per_second": 243458.0,
+  "pipeline_batch_throughput_tx_per_second": 290.8,
+  "api_post_score_ms_in_process_testclient": {
+    "median": 5.42,
+    "p95": 5.78
+  }
+}

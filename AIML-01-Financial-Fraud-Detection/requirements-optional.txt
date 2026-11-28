@@ -1,0 +1,5 @@
+# NOT required and NOT verified by the build. Install only if you want to try these integrations.
+kafka-python>=2.0      # Kafka mode (needs a running broker: docker compose --profile kafka up)
+mlflow>=2.12           # full MLflow (UI: mlflow ui --backend-store-uri sqlite:///mlruns/mlflow.db)
+feast>=0.40            # feast_repo/ definitions are provided but were never run
+playwright>=1.40       # only to regenerate dashboard screenshots

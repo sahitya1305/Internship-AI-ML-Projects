@@ -1,0 +1,60 @@
+{
+  "feature_columns": [
+    "amount",
+    "log_amount",
+    "hour",
+    "day_of_week",
+    "is_night",
+    "is_weekend",
+    "type_code",
+    "channel_code",
+    "cust_txn_count",
+    "txn_1m",
+    "txn_5m",
+    "txn_1h",
+    "amount_sum_1h",
+    "cust_avg_amount",
+    "cust_std_amount",
+    "amount_ratio_to_avg",
+    "amount_zscore",
+    "amount_deviation",
+    "secs_since_prev",
+    "new_device",
+    "device_change",
+    "new_location",
+    "location_change",
+    "device_shared_accounts",
+    "balance_ratio",
+    "balance_drained",
+    "is_new_dest",
+    "dest_repeat_count",
+    "dest_in_count",
+    "dest_distinct_senders",
+    "merchant_txn_count",
+    "near_limit_1h"
+  ],
+  "recommended_settings": {
+    "risk_thresholds": {
+      "medium": 26.74,
+      "high": 38.21,
+      "critical": 76.41
+    }
+  },
+  "ml_threshold": 0.4275038360895004,
+  "split": {
+    "train": 85341,
+    "val": 18287,
+    "test": 18288
+  },
+  "split_method": "chronological (time-ordered rows)",
+  "imbalance_handling": "class_weight / scale_pos_weight=sqrt(neg/pos); no SMOTE",
+  "xgboost_params": {
+    "colsample_bytree": "0.85",
+    "learning_rate": "0.05",
+    "max_depth": "5",
+    "n_estimators": "500",
+    "scale_pos_weight": "8.735080448100213",
+    "subsample": "0.85"
+  },
+  "best_iteration": 431
+}
